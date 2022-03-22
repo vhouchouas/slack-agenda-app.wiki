@@ -54,4 +54,12 @@ Go to the tab `Event Subscriptions` of the Slack app dashboard, check that slack
 
 ## CalDAV part
 
-To be continued ...
+We will now populate the fields `caldav_username`, `caldav_password` and `caldav_url` of the file `config.json`.
+
+Check that credentials are corrects by executing:
+```
+./clitools api-checktokens
+[2022-03-22T23:38:26.832412+00:00] CLITOOLS.INFO: Checking CalDAV client credentials... [] []
+[2022-03-22T23:38:27.344373+00:00] CLITOOLS.INFO: Checking CalDAV client credentials - ok. [] []
+
+```
