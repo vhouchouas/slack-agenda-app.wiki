@@ -63,3 +63,7 @@ Check that credentials are corrects by executing:
 [2022-03-22T23:38:27.344373+00:00] CLITOOLS.INFO: Checking CalDAV client credentials - ok. [] []
 
 ```
+If you use 
+- owncloud/nextcloud, `caldav_url` will be like something like
+`https://www.caldavserver.com/remote.php/dav/calendars/username/calendarname`;
+- Google calendar, you will need to create an [App password](https://support.google.com/accounts/answer/185833?hl=en). `caldav_url` will be like `https://www.google.com/calendar/dav/username@domain.com/events`.
