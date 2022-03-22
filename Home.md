@@ -12,7 +12,7 @@ On your file system:
 ```
 Your web hosting has to serve the folder `Zero-Waste-Paris-slack-agenda-app-*`. It has be writable as logs will be also be stored in that folder.
 
-If you visit https://www.server.com/events.php you should get a blank page, and a log file should have appeared. It content will be like:
+If you visit https://www.server.com/events.php you should get a blank page, and a log file should have appeared on the filesystem. Its content will be like:
 ```
 cat app-2022-03-22.log
 [2022-03-22T22:29:41.096301+00:00] ConfigReader.ERROR: config.json not found [] []
