@@ -67,3 +67,31 @@ If you use
 - owncloud/nextcloud, `caldav_url` will be like something like
 `https://www.caldavserver.com/remote.php/dav/calendars/username/calendarname`;
 - Google calendar, you will need to create an [App password](https://support.google.com/accounts/answer/185833?hl=en). `caldav_url` will be like `https://www.google.com/calendar/dav/username@domain.com/events`.
+
+## Backend part
+### MySQL
+### SQLite
+### Testing
+```
+./clitools database-checkconnection
+[2022-03-23T00:03:29.412473+00:00] CLITOOLS.INFO: Checking database connection...  [] []
+[2022-03-23T00:03:29.414320+00:00] CLITOOLS.INFO: Checking database connection - ok. [] []
+```
+### Create tables
+```
+./clitools database-create
+[2022-03-23T00:05:00.504370+00:00] MySQLAgenda.INFO: Create database tables... [] []
+[2022-03-23T00:05:00.540826+00:00] MySQLAgenda.INFO: Create database tables - done. [] []
+```
+# Fetch events
+
+```
+./clitools checkAgenda
+[2022-03-23T00:05:20.365671+00:00] CLITOOLS.INFO: Checking Agenda...  [] []
+[2022-03-23T00:05:21.256754+00:00] MySQLAgenda.DEBUG: local CTag is NULL, remote CTag is http://sabre.io/ns/sync/1094 [] []
+[2022-03-23T00:05:21.257030+00:00] MySQLAgenda.DEBUG: Agenda update needed [] []
+.
+.
+.
+[2022-03-23T00:05:22.273525+00:00] CLITOOLS.INFO: Checking Agenda - done [] []
+```
